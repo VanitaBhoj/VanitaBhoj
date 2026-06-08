@@ -91,19 +91,12 @@ QR-based event check-in platform with automated attendance management, secure au
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VanitaBhoj\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VanitaBhoj\&layout=compact)
-
----
 
 ## Connect With Me
 
-* LinkedIn: https://linkedin.com/in/your-linkedin-profile
+* LinkedIn: [https://linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/vanita-bhoj-519a762a8/)
 * GitHub: https://github.com/VanitaBhoj
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* Email: [vanitabhoj271@gmail.com](mailto:vanitabhoj271@gmail.com)
 
 ---
 
