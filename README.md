@@ -52,7 +52,7 @@ Git • GitHub • Docker • Redis • Postman • AWS
 
 AI-powered mock interview platform featuring adaptive questioning, multimodal candidate evaluation, semantic scoring, live coding interviews, and automated performance analytics.
 
-**Tech:** Next.js, React, Node.js, PostgreSQL, OpenAI APIs, Redis, WebRTC
+**Tech:** Next.js, React, Node.js, PostgreSQL, OpenAI APIs
 
 ---
 
